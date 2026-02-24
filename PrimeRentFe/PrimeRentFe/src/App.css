@@ -1,0 +1,258 @@
+/* --- Body & Fonts --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #2c3e50;
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* --- Navbar --- */
+.navbar {
+    background-color: #2c3e50;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.6rem;
+    color: #ecf0f1 !important;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    color: #ecf0f1 !important;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #3498db !important;
+}
+
+/* --- Container --- */
+.container {
+    max-width: 100;       
+    margin-left: auto;       
+    margin-right: auto;        
+    margin-top: 2rem;         
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    flex: 1;
+}
+
+/* --- Headings --- */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    text-align: center; 
+}
+
+h4 {
+    color: #34495e;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* --- Buttons --- */
+.btn {
+    border-radius: 5px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+
+.btn-primary:hover {
+    background-color: #1c5980;
+    border-color: #1c5980;
+}
+
+.btn-info {
+    background-color: #16a085;
+    border-color: #16a085;
+}
+
+.btn-info:hover {
+    background-color: #117a65;
+    border-color: #117a65;
+}
+
+.btn-danger {
+    background-color: #c0392b;
+    border-color: #c0392b;
+}
+
+.btn-danger:hover {
+    background-color: #7f1f18;
+    border-color: #7f1f18;
+}
+
+/* --- Tables --- */
+.table {
+    margin: 1rem auto;   
+    width: 90%;       
+}
+
+.table th {
+    background-color: #34495e;
+    color: #ecf0f1;
+    text-align: center;
+    font-weight: 600;
+}
+
+.table td {
+    background-color: #ecf0f1;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Hover effect for rows */
+.table tbody tr:hover td {
+    background-color: #dfe6e9;
+}
+
+/* --- Forms --- */
+.mb-3.border.p-3 {
+    margin: 1rem auto; 
+    max-width: 600px;
+}
+
+/* ===== Add & Edit Pages Style ===== */
+
+.form-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 2rem;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* inputs */
+.form-card input,
+.form-card select {
+    border-radius: 6px;
+}
+
+/* buttons area */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1.5rem;
+}
+
+
+
+
+
+/* dashboard.css */
+.dashboard {
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+.alerts {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.alert {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  flex: 1;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.summary, .insights {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  flex: 1;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background-color: #0d6efd;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #084298;
+}
+
+
+
+/* --- Footer --- */
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    font-size: 1rem;
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 1px solid #bdc3c7;
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* --- Filter dropdown --- */
+.mb-3 select {
+    display: inline-block;
+    vertical-align: middle;
+}
+

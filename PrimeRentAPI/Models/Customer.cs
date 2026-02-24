@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace PrimeRentAPI.Models;
+
+public partial class Customer
+{
+    public int CustomerId { get; set; }
+
+    public string FullName { get; set; } = null!;
+
+    public string Phone { get; set; } = null!;
+
+    public string Email { get; set; } = null!;
+
+    public string LicenseNumber { get; set; } = null!;
+
+    public string Status { get; set; } = null!;
+
+    public virtual ICollection<Reservation> Reservations { get; set; } = new List<Reservation>();
+}

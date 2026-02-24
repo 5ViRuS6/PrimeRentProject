@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "RcooQr9qoGt+GFQHRqU1Ss7xi4T095i6oqYCbRK26gI=",
+  "Source": "PrimeRentAPI",
+  "BasePath": "_content/PrimeRentAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
